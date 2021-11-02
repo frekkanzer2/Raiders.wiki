@@ -8,9 +8,13 @@ Ecaflips are warrior gamblers who can be found anywhere they can win big or lose
 
 ## About
 
+![](https://github.com/frekkanzer2/Raiders/blob/main/Wiki-Images/buffer.png?raw=true)
+![](https://github.com/frekkanzer2/Raiders/blob/main/Wiki-Images/damage%20dealer.png?raw=true)
+![](https://github.com/frekkanzer2/Raiders/blob/main/Wiki-Images/healer.png?raw=true)
+
 * Buffer
-* Healer
 * Damage Dealer
+* Healer
 
 ## Heroes
 
