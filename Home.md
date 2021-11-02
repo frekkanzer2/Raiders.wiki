@@ -1,7 +1,7 @@
 Welcome to the Raiders wiki!
 
 Classes:
-* Ecaflip
+* [Ecaflip](https://github.com/frekkanzer2/Raiders/wiki/Ecaflip)
 * Iop
 * Cra
 * Sacrieur
