@@ -8,6 +8,10 @@ Iops are dauntless warriors beyond reproach. They know how to use their weapons,
 
 ## About
 
+![](https://github.com/frekkanzer2/Raiders/blob/main/Wiki-Images/damage%20dealer.png?raw=true) 
+![](https://github.com/frekkanzer2/Raiders/blob/main/Wiki-Images/buffer.png?raw=true) 
+![](https://github.com/frekkanzer2/Raiders/blob/main/Wiki-Images/high%20stats.png?raw=true) 
+
 * Damage Dealer
 * Buffer
 * High Stats
