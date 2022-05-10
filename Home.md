@@ -9,3 +9,6 @@ Classes:
 * Elatrop
 * Masqueraider
 * Feca
+
+MvP:
+* [Class bonus](https://github.com/frekkanzer2/Raiders/wiki/PvM:-Bonuses)
