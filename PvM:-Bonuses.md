@@ -46,3 +46,4 @@
 + Effect: get 1 PA and 1 PM if it's the last hero standing
 ## Uginak
 + Effect: at the start of the game, get 1 RAGE for each Uginak ally in-game
++ HP bonus: +100% of stats initiative
