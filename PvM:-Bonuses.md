@@ -8,7 +8,7 @@
 ## Sacrieur
 + HP bonus: +100% of stats HP
 ## Xelor
-+ Effect: if stats PA gains at least 1 PA, all adjacent allies gain 1 PA at the start of the turn
++ Effect: if stats PA gains at least 1 PA, all allies gains 1 PA at the start of Xelor's turn
 ## Elatrop
 + PM bonus: +1 if stats PM gains 2 PM
 ## Danzal
